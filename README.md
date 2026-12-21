@@ -42,4 +42,29 @@ Byte’s a tiny T. rex with a space helmet and a very specific diet. He takes on
 
 </details>
 
+## 💌 incoming transmission
+
+Currently accepting new side quests — internships, collaborations,
+creative projects and opportunities I haven't even thought of yet.
+
+Dinosaur facts are also welcome.
+
+<p align="center">
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=nainadeep09@gmail.com">
+    <img src="./email.png" width="120" alt="Email me">
+  </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/nainadeep-kaur-a53802371/">
+    <img src="./LinkedIn-button.png" width="120" alt="LinkedIn">
+  </a>
+  &nbsp;
+  <a href="https://github.com/naina-deep?tab=repositories">
+    <img src="./quests.png" width="120" alt="Side Quests">
+  </a>
+</p>
+
+<p align="center">
+  <sub>♡ thanks for stopping by. byte says hi.</sub>
+</p>
+
 
