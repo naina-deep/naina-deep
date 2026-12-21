@@ -44,6 +44,5 @@ Byte’s a tiny T. rex with a space helmet and a very specific diet. He takes on
 
 ## 💌 incoming transmission
 
-I’m looking for a **business analytics internship**. I’d love to hear about your team, a problem you’re solving, or a dinosaur fact I haven’t heard yet.
-
+Currently accepting new side quests — *internships, collaborations, creative projects and opportunities* I haven't even thought of yet. Dinosaur facts are also welcome
 [Connect on LinkedIn](https://www.linkedin.com/in/nainadeep-kaur-a5380237/) · [Email me](mailto:nainadeepkaur07@gmail.com) · [One more side quest ↗](https://github.com/naina-deep?tab=repositories)
