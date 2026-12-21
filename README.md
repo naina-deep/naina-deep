@@ -42,9 +42,4 @@ Byte’s a tiny T. rex with a space helmet and a very specific diet. He takes on
 
 </details>
 
-## 💌 incoming transmission
 
-Currently accepting new side quests — *internships, collaborations, creative projects and opportunities* I haven't even thought of yet. Dinosaur facts are also welcome
-
-
-[Connect on LinkedIn](https://www.linkedin.com/in/nainadeep-kaur-a5380237/) · [Email me](mailto:nainadeepkaur07@gmail.com) · [One more side quest ↗](https://github.com/naina-deep?tab=repositories)
